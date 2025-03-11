@@ -167,7 +167,7 @@ h2 {
   justify-content: center;
   column-gap: 40px;
 }
-.recipes__video-item {
+.recipes_video_item {
   display: flex;
   flex-direction: column;
 }
@@ -176,7 +176,7 @@ h2 {
   height: 273px;
   border: 0px;
 }
-.recipes__video-caption {
+.recipes__caption {
   display: flex;
   justify-content: space-between;
   font-family: "Inter", Arial, serif;
