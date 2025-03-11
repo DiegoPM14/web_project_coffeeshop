@@ -31,28 +31,34 @@
   <body>
     <div class="page">
       <header class="header">
-        <nav class="nav">
+        <nav class="header__nav">
           <img
             src="./images/logo_coffeeshop_dark.svg"
             alt="coffee shop logo"
-            class="nav__logo"
+            class="header__logo"
           />
-          <ul class="nav__links">
-            <li>
-              <a class="nav__link nav_link_recipes" href="#recipes">Recetas</a>
+          <ul class="header__links">
+            <li class="header__item">
+              <a class="header__link header__link--recipes" href="#recipes"
+                >Recetas</a
+              >
             </li>
-            <li>
-              <a class="nav__link nav_link_reservation" href="#reservation"
+            <li class="header__item">
+              <a
+                class="header__link header__link--reservation"
+                href="#reservation"
                 >Reservar una mesa</a
               >
             </li>
-            <li>
-              <a class="nav__link nav_link_footer" href="#footer">Contactos</a>
+            <li class="header__item">
+              <a class="header__link header__link--footer" href="#footer"
+                >Contactos</a
+              >
             </li>
           </ul>
         </nav>
         <h1 class="header__title">
-          <span class="header__span-accent">Café de especialidad</span>
+          <span class="header__accent">Café de especialidad</span>
           en&nbsp;Triple&nbsp;Peaks
         </h1>
         <p class="header__description">
@@ -65,7 +71,7 @@
           class="header__image"
         />
         <div class="header__footer">
-          <div class="header__footer header__schedules">
+          <div class="header__schedules">
             <p class="header__paragraph">Horario:</p>
             <p class="header__paragraph">
               Lunes a Viernes (de 10:00h a 19:00h)
@@ -74,7 +80,7 @@
               Sábados y Domingos (de 11:00h a 18:00h)
             </p>
           </div>
-          <div class="header__footer header__address">
+          <div class="header__address">
             <p class="header__paragraph">
               Avenida del Éxito 200, Ciudad Triple Peaks
             </p>
@@ -93,7 +99,7 @@
             </p>
           </div>
           <div class="recipes__videos">
-            <div class="recipes recipes_video_item">
+            <div class="recipes__video-item">
               <iframe
                 class="recipes__iframe"
                 src="https://www.youtube.com/embed/j6VlT_jUVPc?si=rbigi73D6nNRgu9n"
@@ -103,15 +109,15 @@
                 allowfullscreen
               ></iframe>
               <div class="recipes__caption">
-                <div class="recipes recipes_caption_text">
+                <div class="recipes__caption-text">
                   <p>Receta en Aeropress</p>
                 </div>
-                <div class="recipes recipes_caption_time">
+                <div class="recipes__caption-time">
                   <p>~5 min</p>
                 </div>
               </div>
             </div>
-            <div class="recipes recipes_video_item">
+            <div class="recipes__video-item">
               <iframe
                 class="recipes__iframe"
                 src="https://www.youtube.com/embed/st571DYYTR8?si=q6vmjSLOQW7Mxha8"
@@ -121,10 +127,10 @@
                 allowfullscreen
               ></iframe>
               <div class="recipes__caption">
-                <div class="recipes__caption recipes_video_caption_text">
+                <div class="recipes__caption-text">
                   <p>Receta en cafetera francesa</p>
                 </div>
-                <div class="recipes__caption recipes_caption_time">
+                <div class="recipes__caption-time">
                   <p>~15 min</p>
                 </div>
               </div>
