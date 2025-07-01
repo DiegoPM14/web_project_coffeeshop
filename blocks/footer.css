@@ -55,3 +55,40 @@
 .footer__list:last-of-type {
   margin-bottom: 0;
 }
+
+.footer__list-item {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.footer__social-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+}
+
+.footer__social-link {
+  color: #ffff;
+  text-decoration: none;
+  font-family: "Inter", Arial, serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+.footer__social-link:hover {
+  color: #c1c1c1;
+}
+
+.footer__copyright {
+  z-index: 4;
+  color: #ffff;
+  margin: 108px auto 60px 80px;
+  font-family: "Inter", Arial, serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 20px;
+}
